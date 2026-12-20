@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Secrets
+.env
+
+# Django
+db.sqlite3
+*.log
+media/
+static/
+
+# Frontend is provided separately and must not be part of this repo
+frontend/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

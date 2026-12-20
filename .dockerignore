@@ -1,0 +1,10 @@
+.git
+.env
+env/
+venv/
+.venv/
+frontend/
+media/
+static/
+__pycache__/
+*.py[cod]
